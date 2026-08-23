@@ -15,7 +15,7 @@ SCHEMA = {
     },
 }
 
-BRIDGE_URL = os.getenv("WHATSAPP_BRIDGE_URL", "http://localhost:3001")
+BRIDGE_URL = os.getenv("WHATSAPP_BRIDGE_URL")
 
 
 def _normalize(to: str) -> str:
