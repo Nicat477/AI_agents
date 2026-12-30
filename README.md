@@ -75,10 +75,13 @@ Terminalda çıxan QR kodu telefonunuzdan (WhatsApp → Bağlı cihazlar) skan e
 
 ### 4. Postgres
 
-Layihə **xarici/mövcud** bir Postgres bazasına qoşulur (yeni, ayrıca baza yaratmır). `.env`-dəki `DATABASE_URL`-i öz real baza məlumatlarınızla doldurun, sonra cədvəlləri (Task/TaskLog/LinkedInUsage) yaradın:
+Layihə **xarici/mövcud** bir Postgres bazasına qoşulur (yeni, ayrıca baza yaratmır). `.env`-dəki `DATABASE_URL`-i öz real baza məlumatlarınızla doldurun, sonra cədvəlləri (Task/TaskLog/LinkedInUsage/Conversation) yaradın:
 ```powershell
 python -m core.db
 ```
+
+`Conversation` cədvəli WhatsApp/LinkedIn lead-i ilə satış dialoqunun kontekstini
+server restartından sonra da saxlayır.
 
 ### 5. LinkedIn (Unipile) — webhook qurulumu
 
@@ -134,6 +137,8 @@ VPS-də real, sabit domeniniz olacağı üçün ngrok lazım deyil — `register
 
 ## Təhlükəsizlik qeydləri
 
+- Telegram-dakı `TELEGRAM_OWNER_CHAT_ID`-ni mütləq doldurun. Dolu olduqda yalnız
+  həmin chat Director-a tapşırıq verə bilər.
 - LinkedIn inteqrasiyası (Unipile) real hesabınızı avtomatlaşdırır — bu, LinkedIn-in istifadə şərtlərinə ziddir və hesab bağlanma (ban/suspend) riski daşıyır
 - Gündəlik limitlər (`LINKEDIN_DAILY_SEARCH_LIMIT`, `LINKEDIN_DAILY_MESSAGE_LIMIT`, `LINKEDIN_DAILY_INVITE_LIMIT`) riski azaldır, sıfırlamır
 

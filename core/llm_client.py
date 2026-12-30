@@ -21,11 +21,23 @@ async def call_agent(
     user_message: str,
     tools: list | None = None,
     previous_interaction_id: str | None = None,
+    runtime_instruction: str | None = None,
+    audio: dict | None = None,
 ):
     system_prompt = build_system_prompt(agent_name)
+    if runtime_instruction:
+        system_prompt = f"{system_prompt}\n\n---\n\n{runtime_instruction}"
+
+    if audio:
+        input_content = [{"type": "audio", "data": audio["base64"], "mime_type": audio["mime_type"]}]
+        if user_message:
+            input_content.append({"type": "text", "text": user_message})
+    else:
+        input_content = user_message
+
     kwargs = {
         "model": AGENT_MODELS.get(agent_name, DEFAULT_MODEL),
-        "input": user_message,
+        "input": input_content,
         "system_instruction": system_prompt,
     }
     if tools:

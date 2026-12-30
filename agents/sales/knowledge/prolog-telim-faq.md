@@ -14,18 +14,20 @@
 - **150+ işçimiz var?** CIPS PRO + korporativ müqavilə.
 
 ## Qiymət və paketlər
-- **Qiymət?** REGULAR 187 ₼/ay, MASTER 349 ₼/ay, CIPS PRO 399 ₼/ay (seat başına, illik ödənişdə endirimli)
-- **Ən ucuz?** REGULAR. **Ən populyar?** MASTER.
+- **Qiymət?** REGULAR 219 ₼ / seat / ay, MASTER 349 ₼ / seat / ay, CIPS PRO 399 ₼ / seat / ay. Hər üç paket 12 aylıq müqavilə əsasında təqdim olunur.
+- **Endirim varmı?** Korporativ və illik endirim var; dəqiq faiz və yekun məbləğ kalkulyatorda hesablanır.
+- **Ən ucuz?** REGULAR. **Ən populyar / Best Value?** MASTER.
 - **Qiymət bir şəxs üçündürmü?** Bəli, seat (bir işçi) üçündür.
-- **REGULAR vs MASTER fərqi?** MASTER-ə CIPS L2–L4 + tyutor + sınaq imtahanları + ildə 2 Regular kurs daxildir.
-- **MASTER vs CIPS PRO fərqi?** MASTER = CIPS L2–L4 + Regular kurslar. CIPS PRO = yalnız CIPS, tam L2–L6.
-- **Gizli əlavə ödəniş var?** Bazada belə şərt yoxdur; sabit abunə qiyməti vurğulanır (regional on-site səfər xərcləri istisna).
+- **REGULAR nə verir?** İldə 3 canlı Regular kurs, assessment və competency profile, fərdi learning path, material və qeydlər, sertifikatlar, HR dashboard, 6 masterclass və limitsiz webinar.
+- **REGULAR vs MASTER fərqi?** MASTER CIPS + Practical Track-dir: ildə 2 CIPS + 2 canlı Regular kurs, CIPS roadmap, tutor support, pre-module assessment və mock exam daxildir; REGULAR paketinin dashboard və sertifikat imkanları da qalır.
+- **MASTER vs CIPS PRO fərqi?** MASTER CIPS-i praktik Regular kurslarla birləşdirir. CIPS PRO tam CIPS fokusludur: ildə 4 CIPS kursu/modulu, dedicated pathway və CIPS progression dashboard təqdim edir.
+- **Gizli əlavə ödəniş var?** Rəsmi CIPS qeydiyyat və imtahan xərcləri CIPS PRO-da ayrıca hesablanır. Regional on-site səfər xərcləri də ayrıca razılaşdırıla bilər.
 
 ## Ödəniş
 - **Necə ödəyə bilərəm?** Bank köçürməsi, bank kartı, taksit kartları; korporativ üçün proforma invoice.
 - **Hissə-hissə?** Bəli, Birbank/Leobank/Unibank UCard taksiti ilə (illik planlar).
 - **Pulumu geri ala bilərəm?** Bəli, 30 günlük məmnunluq zəmanəti.
-- **Tələbə/korporativ endirimi?** Bazada dəqiq faiz yoxdur — əlaqə saxlamağı tövsiyə et.
+- **Tələbə/korporativ endirimi?** Korporativ və illik endirim kalkulyatorda hesablanır; dəqiq faiz əvvəlcədən deyilmir.
 
 ## Sınaq / kampaniya
 - **Ödənişsiz sınaya bilərəm?** Bəli, 30 gün, kredit kartı tələb olunmadan, tam funksionallıqla.
@@ -39,7 +41,7 @@
 ## CIPS və sertifikat
 - **CIPS nədir?** Beynəlxalq satınalma ixtisası; MASTER-də L2–L4, CIPS PRO-da L2–L6.
 - **Sertifikat beynəlxalqdırmı?** CIPS sertifikatları beynəlxalq, Regular sertifikatları co-branded.
-- **İmtahan haqqı qiymətə daxildirmi?** Bazada dəqiq yoxdur — əlaqə saxlamağı tövsiyə et.
+- **İmtahan haqqı qiymətə daxildirmi?** Rəsmi CIPS qeydiyyat və imtahan xərcləri ayrıca hesablanır.
 
 ## Əlaqə
 Sizinlə necə əlaqə saxlaya bilərəm? — E-poçt: prolog.edu@gmail.com (1 iş günü ərzində cavab). Demo sifariş etmək də mümkündür.

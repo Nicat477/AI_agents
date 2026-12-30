@@ -49,3 +49,20 @@ class LinkedInUsage(Base):
     search_count: Mapped[int] = mapped_column(Integer, default=0)
     invite_count: Mapped[int] = mapped_column(Integer, default=0)
     message_count: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class Conversation(Base):
+    """Bir kontaktla davam edən agent söhbətinin dayanıqlı vəziyyəti."""
+
+    __tablename__ = "conversations"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    conversation_key: Mapped[str] = mapped_column(String(255), unique=True, index=True)
+    channel: Mapped[str] = mapped_column(String(30))
+    agent: Mapped[str] = mapped_column(String(50))
+    interaction_id: Mapped[str | None] = mapped_column(String(255), nullable=True)
+    task_id: Mapped[str | None] = mapped_column(String(36), ForeignKey("tasks.id"), nullable=True)
+    task_description: Mapped[str | None] = mapped_column(Text, nullable=True)
+    status: Mapped[str] = mapped_column(String(30), default="active")
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
+    updated_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow)

@@ -35,36 +35,54 @@
 - CIPS: Level 2, 3, 4, 5, 6
 - İngilis dili: Satınalma üçün İxtisaslaşmış İngilis Dili
 
-Paket üzrə əhatə: REGULAR — 24 təlim (CIPS istisna); MASTER — 26 təlim (+ CIPS L2–L4); CIPS PRO — 5 təlim (yalnız CIPS L2–L6)
+İllik canlı təlim əhatəsi: REGULAR — 3 Regular kurs; MASTER — 2 CIPS + 2
+Regular kurs; CIPS PRO — 4 CIPS kursu/modulu.
 
 ## Təlim formatları
 Onlayn + oflayn (əyani) canlı təlim; MASTER/CIPS PRO-da komanda ölçüsünə görə ofisdə (on-site) də mümkün — regional səfər xərcləri ayrıca razılaşdırılır.
 
 ## Paketlər və Qiymətlər (seat/işçi başına)
 
-### REGULAR — 187 ₼/ay (illik 159 ₼/ay)
-Uyğun: ~20-yə qədər işçi. 24 təlim.
+### REGULAR — 219 ₼ / seat / ay
+Komanda inkişafı üçün optimal giriş paketidir. 12 aylıq müqavilə, canlı onlayn
+və oflayn təlim formatı. Korporativ və illik endirimlərin dəqiq məbləği
+kalkulyatorda hesablanır.
 - İldə 3 canlı Regular kurs
-- Kurs materialları + sessiya qeydləri
-- Praktiki tapşırıqlar + qrup rəyi
-- Komanda proqres paneli (rəhbər/HR)
-- Rüblük PDF hesabat
-- Hər kurs üçün sertifikat
-- İldə 6 master-klass, limitsiz vebinarlar, icma girişi
+- İlkin skills assessment və competency profile
+- Fərdi tövsiyə olunan learning path
+- Aktiv abunəlik dövründə kurs materialları və sessiya qeydləri
+- Praktiki tapşırıqlar, qrup feedback-i və hər tamamlanan kurs üzrə sertifikat
+- İldə 6 masterclass, limitsiz webinar
+- HR dashboard, progress və team analytics
+- Professional community və tədbirlərə prioritet giriş
 
-### MASTER — 349 ₼/ay (illik 297 ₼/ay) — "Ən populyar"
-Uyğun: ~50-yə qədər işçi. 26 təlim (peşəkar + CIPS L2–L4).
-- CIPS L2–L4 canlı qrup + rəsmi materiallar + tyutor dəstəyi
-- Hər unitdən əvvəl sınaq imtahanı, imtahan qeydiyyatı, unit izləmə
-- İldə 2 canlı Regular kurs
-- Regular-dakı hər şey (panel, hesabat, co-branded sertifikat)
+### MASTER — 349 ₼ / seat / ay — "Ən populyar / Best Value"
+CIPS + Practical Track: beynəlxalq CIPS yanaşmasını yerli praktik təlimlə
+birləşdirən flagship proqramdır. 12 aylıq müqavilədə 4 əsas learning experience
+var: 2 CIPS + 2 Regular. Korporativ və illik endirimlər kalkulyatorda hesablanır.
+- İldə 2 CIPS + 2 canlı Regular kurs
+- Individual CIPS roadmap və learning path
+- CIPS tutor support, unit üzrə müşayiət
+- Pre-module assessment, mock exam və exam preparation
+- REGULAR paketindəki assessment, dashboard və sertifikat imkanları
+- Quarterly HR progress review və CIPS readiness tracking
+- Limitsiz webinar/masterclass, community və tədbirlərə prioritet giriş
 
-### CIPS PRO — 399 ₼/ay (illik 280 ₼/ay)
-Uyğun: böyük/korporativ komandalar. Yalnız 5 təlim (CIPS L2–L6, Regular kurs yoxdur).
-- Tam CIPS diapazonu L2–L6, tyutor dəstəyi, sınaq imtahanları
-- Rəsmi beynəlxalq sertifikat və diplom
+### CIPS PRO — 399 ₼ / seat / ay
+Professional CIPS Track — CIPS üzrə fokuslanmış intensiv peşəkar inkişaf yoludur.
+12 aylıq müqavilə ilə tam CIPS fokuslu inkişaf təqdim edir. Korporativ və illik
+endirimlərin dəqiq məbləği kalkulyatorda hesablanır.
+- İldə 4 canlı CIPS kursu/modulu
+- Dedicated CIPS learning pathway
+- Tutor support, modul üzrə progress tracking
+- Mock exam, exam readiness və preparation support
+- HR üçün CIPS progression dashboard və hesabat
+- Registration və exam booking üzrə inzibati dəstək
+- Limitsiz webinar, masterclass və community access
+- Rəsmi CIPS qeydiyyat və imtahan xərcləri ayrıca hesablanır
 
-**Endirim faizi qeydi:** səhifədə bəzən 15%, bəzən −20% göstərilir; faktiki olaraq Regular/Master ≈15%, CIPS Pro ≈30%. Dəqiq rəqəm müştəriyə prolog.edu@gmail.com vasitəsilə təsdiqlənməlidir — özündən dəqiq faiz demə.
+**Endirim qeydi:** yalnız korporativ və illik endirim olduğunu de; dəqiq faiz və
+yekun məbləğ kalkulyator nəticəsi olmadan deyilmir.
 
 ## Qeydiyyat prosesi
 1. Müraciət ("Ödənişsiz başla" / "Demo sifariş" / prolog.edu@gmail.com)

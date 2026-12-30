@@ -18,7 +18,7 @@ SCHEMA = {
 BRIDGE_URL = os.getenv("WHATSAPP_BRIDGE_URL")
 
 
-def _normalize(to: str) -> str:
+def normalize_recipient(to: str) -> str:
     """Sales istənilən formatda nömrə yaza bilər (+994 50 ..., boşluqlu, tirəli və s.) —
     biz özümüz təmizləyib düzgün formata salırıq, modeldən dəqiqlik gözləmirik."""
     if "@" in to:
@@ -28,7 +28,7 @@ def _normalize(to: str) -> str:
 
 
 async def execute(args: dict) -> str:
-    to = _normalize(args["to"])
+    to = normalize_recipient(args["to"])
 
     async with httpx.AsyncClient() as client:
         try:

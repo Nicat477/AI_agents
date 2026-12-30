@@ -1,16 +1,33 @@
 # Python
 venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
 
-# Secrets — ƏSAS SƏTIR, BUNU MÜTLƏQ SAXLAYIN
+# Environment variables
 .env
+.env.*
+!.env.example
 
-# Node
+# Node.js
 node_modules/
 
-# Sessiya/credential datası
-whatsapp-bridge/auth_session/
+# Authentication sessions
+auth_session/
 linkedin_session/
 
+# Database
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# Local settings
+.vscode/
+.idea/
+Microsoft/

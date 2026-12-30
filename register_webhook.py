@@ -12,7 +12,7 @@ ACCOUNT_ID = os.getenv("UNIPILE_ACCOUNT_ID")
 async def main():
     ngrok_url = input("ngrok URL-inizi yapışdırın (https://xxxx.ngrok-free.app): ").strip()
 
-    async with httpx.AsyncClient() as client:
+    async with httpx.AsyncClient(timeout=30) as client:
         resp = await client.post(
             f"https://{DSN}/api/v1/webhooks",
             headers={"X-API-KEY": API_KEY, "content-type": "application/json"},
